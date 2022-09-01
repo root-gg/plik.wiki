@@ -4,7 +4,7 @@ you must use the user and the group that you want take on consideration that you
 
 /etc/systemd/system/plikd.service
 
-`
+
 [Unit]
 Description=Plik File Sharing Service
 After=network.target systemd-journald-dev-log.socket
@@ -29,4 +29,3 @@ NoNewPrivileges=true
 [Install]
 WantedBy=multi-user.target
 
-`
