@@ -30,3 +30,12 @@ NoNewPrivileges=true
 [Install]
 WantedBy=multi-user.target
 }}}
+
+Afther of that you can enable the service:
+
+systemctl enable plik
+systemctl start plik
+
+you can check plik with:
+
+sysstemcl stop plik
