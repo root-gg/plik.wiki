@@ -4,7 +4,8 @@ Take on consideration you have a plik server running on local host:
 
 I your default .conf of you apache edit the file and add this to the end of the file.
 
-{{{<ifmodule mod_proxy.c>
+{{{
+<ifmodule mod_proxy.c>
   #turning ProxyRequests on and allowing proxying from all may allow
   #spammers to use your proxy to send email.
 
